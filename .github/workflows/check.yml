@@ -1,0 +1,21 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y luajit
+      - name: Every script can be read
+        run: |
+          for f in $(git ls-files "*.lua"); do luajit -b "$f" /dev/null || exit 1; done
+      - name: The tests
+        run: luajit tests/run.lua

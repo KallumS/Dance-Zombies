@@ -31,7 +31,7 @@ local function rng(seed)
   end
 end
 
-for _, file in ipairs({ "pattern", "conductor", "serialize", "levelup", "stats", "songs", "synth", "spatial" }) do
+for _, file in ipairs({ "pattern", "conductor", "serialize", "levelup", "stats", "songs", "synth", "spatial", "save" }) do
   local suite = require("tests.test_" .. file)
   suite({ test = test, eq = eq, near = near, truthy = truthy, rng = rng })
 end

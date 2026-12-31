@@ -309,6 +309,9 @@ Save file location (delete it to reset, or use Options → Reset progress):
 - macOS: `~/Library/Application Support/LOVE/dance-zombies/save.lua`
 - Linux: `~/.local/share/love/dance-zombies/save.lua`
 
+Beside it, `save-before.lua` is the one before, used if `save.lua` is ever damaged (a crash or a
+full disk while saving); the damaged one is kept as `save-damaged-1.lua`.
+
 ## 10. Shipping a build
 
 A `.love` file is just a zip of the project:

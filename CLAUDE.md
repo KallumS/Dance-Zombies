@@ -70,7 +70,7 @@ molotov→keys, lightning_mic→lead. `bed` stem is always audible.
 
 Playable end-to-end: 6 weapons + 6 evolutions, 8 passives, 4 characters, 4 zombie types + a
 boss every 1,000 kills, 3 stages/songs, Hyper mode, brain shop, 9 achievements, ruins, and
-the 10k ending. 29 unit tests pass. A bot completed a full Graveyard run in ~13.5 min of game time
+the 10k ending. 34 unit tests pass (GitHub runs them on every pull request). A bot completed a full Graveyard run in ~13.5 min of game time
 (level 51, no evolutions).
 
 Known gaps / likely next work:
